@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Resume</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- Header -->
+
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+      
+      <h1 class="text-xl font-bold text-gray-800">Portfolio</h1>
+
+      <!-- Navigation -->
+      <nav class="hidden md:flex space-x-8 text-sm font-medium">
+        <a href="index.html" class="text-teal-500 border-b-2 border-teal-500 pb-1">Home</a>
+        <a href="About.html" class="hover:text-teal-500 transition">About</a>
+        <a href="resume.html" class="hover:text-teal-500 transition">Resume</a>
+        <a href="skills.html" class="hover:text-teal-500 transition">Skills</a>
+        <a href="project.html" class="hover:text-teal-500 transition">Projects</a>
+        <a href="#contact" class="hover:text-teal-500 transition">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Icon -->
+      <div class="md:hidden text-2xl cursor-pointer">☰</div>
+    </div>
+  </header>
+
+<!-- Resume Section -->
+<section class="max-w-5xl mx-auto bg-white mt-8 p-8 rounded-lg shadow">
+
+  <!-- Name -->
+  <div class="text-center mb-8">
+    <h2 class="text-3xl font-bold">Gaurav Pawar</h2>
+    <p class="text-gray-600">Frontend Developer</p>
+    <p class="text-sm text-gray-500">Email: your@email.com | Phone: +91 XXXXXXXX</p>
+  </div>
+
+  <!-- Education -->
+  <div class="mb-6">
+    <h3 class="text-xl font-semibold text-teal-500 mb-2">Education</h3>
+    <p><strong>BCA</strong> - Pune University (2025)</p>
+    <p class="text-gray-600 text-sm">Focused on Web Development</p>
+  </div>
+
+  <!-- Skills -->
+  <div class="mb-6">
+    <h3 class="text-xl font-semibold text-teal-500 mb-2">Skills</h3>
+    <ul class="list-disc ml-5 text-gray-700">
+      <li>HTML, CSS, JavaScript</li>
+      <li>React.js</li>
+      <li>Node.js & Express</li>
+      <li>MongoDB</li>
+      <li>Tailwind CSS</li>
+    </ul>
+  </div>
+
+  <!-- Projects -->
+  <div class="mb-6">
+    <h3 class="text-xl font-semibold text-teal-500 mb-2">Projects</h3>
+
+    <p><strong>Employee Management System</strong></p>
+    <p class="text-gray-600 text-sm mb-2">
+      Built with MERN stack with login, registration and CRUD features.
+    </p>
+
+    <p><strong>E-commerce Frontend</strong></p>
+    <p class="text-gray-600 text-sm mb-2">
+      Developed UI using React and Redux.
+    </p>
+
+    <p><strong>Weather App</strong></p>
+    <p class="text-gray-600 text-sm">
+      API-based weather app with real-time data.
+    </p>
+  </div>
+
+  <!-- Button -->
+ <div class=" mt-8">
+    <a href="resume.pdf" download class="bg-teal-500 text-white px-6 py-3 rounded hover:bg-teal-600">
+      Download PDF
+    </a>
+  </div>
+</section>
+
+</body>
+</html>

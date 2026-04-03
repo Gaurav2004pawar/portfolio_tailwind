@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+  <!-- Header -->
+  <header class="w-full bg-white shadow-sm fixed top-0 left-0 z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+      <h1 class="text-xl font-semibold tracking-wide">portfolio website</h1>
+
+      <nav class="hidden md:flex space-x-6 text-sm font-medium">
+        <a href="index.html" class="text-teal-500 border-b-2 border-teal-500 pb-1">Home</a>
+        <a href="About.html" class="hover:text-teal-500">About</a>
+        <a href="resume.html" class="hover:text-teal-500 transition">Resume</a>
+        <a href="skills.html" class="hover:text-teal-500">Skills</a>
+        <a href="project.html" class="hover:text-teal-500">Project</a>
+        <a href="#Contact" class="hover:text-teal-500">Contact</a>
+      </nav>
+
+      <div class="md:hidden cursor-pointer text-2xl">☰</div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="mt-28 max-w-6xl mx-auto p-6">
+    <h2 class="text-3xl font-bold text-center mb-10">About information</h2>
+
+    <div class="bg-white shadow-lg rounded-lg p-8 grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- Left Image -->
+      <div>
+        <img 
+          src="./asset/gaurav.png" 
+          alt="Gaurav Pawar"
+          class="w-50 h-45 rounded-xl shadow-lg border-4 border-white mx-auto "
+        />
+      </div>
+
+      <!-- Right Content -->
+      <div>
+        <h2 class="text-3xl font-bold mb-6">UI/UX Designer & Web Developer</h2>
+
+        <p class="text-gray-600 mb-8">
+          I am a passionate fresher who loves creating modern and user-friendly websites. 
+          Always eager to learn new technologies and improve my skills.
+        </p>
+
+        <!-- Details Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-gray-700 font-medium">
+          <p>➤ <span class="font-semibold">Birthday:</span> 12 Apr 2004</p>
+          <p>➤ <span class="font-semibold">Age:</span> 22</p>
+
+          <p>➤ <span class="font-semibold">Website:</span> www.portfolio.com</p>
+          <p>➤ <span class="font-semibold">Degree:</span> B.C.A</p>
+
+          <p>➤ <span class="font-semibold">Phone:</span> 9370668268</p>
+          <p>➤ <span class="font-semibold">Email:</span> gaurav@email.com</p>
+
+          <p>➤ <span class="font-semibold">City:</span> Pune</p>
+          <p>➤ <span class="font-semibold">Student:</span> Web Developer</p>
+        </div>
+
+        <!-- Extra Description -->
+        <p class="mt-8 text-gray-600">
+          I enjoy building responsive and interactive web applications. 
+          My goal is to become a skilled full-stack developer and contribute to real-world projects.
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
